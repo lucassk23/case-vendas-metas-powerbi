@@ -1,0 +1,22 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Dados brutos / bases
+data/
+*.csv
+*.xlsx
+*.xls
+*.json
+
+# Arquivos temporários / backup
+*.tmp
+*.bak
+*.old
+
+# Power BI temporários
+*.pbix.autorecover
+*.pbit.autorecover
+
+# Logs
+*.log
